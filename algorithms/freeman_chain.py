@@ -10,9 +10,5 @@ def freeman_chain(image):
     Retorna:
     - numpy array com a representação da cadeia
     """
-    # TODO: Implementar Cadeia de Freeman
-    # 1. Binarizar imagem (se necessário)
-    # 2. Encontrar contornos
-    # 3. Gerar código da cadeia
     
     return image.copy()

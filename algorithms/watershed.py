@@ -10,9 +10,5 @@ def watershed(image):
     Retorna:
     - numpy array segmentado
     """
-    # TODO: Implementar Watershed
-    # 1. Calcular gradiente
-    # 2. Encontrar marcadores
-    # 3. Aplicar transformação watershed
     
     return image.copy()

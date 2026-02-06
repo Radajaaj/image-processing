@@ -1,0 +1,1 @@
+# Arquivo vazio para tornar 'algorithms' um pacote Python
